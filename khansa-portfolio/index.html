@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Khansa Nur Khalisah — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">Khansa</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-hire">Hire Me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section id="home" class="section hero-section">
+    <div class="hero-left">
+      <p class="hero-welcome">Welcome to my digital portfolio</p>
+      <h1 class="hero-name">
+        KHANSA NUR<br/>KHALISAH
+      </h1>
+      <p class="hero-tagline">
+        <span>UI/UX Design</span>
+        <span class="dot">•</span>
+        <span>Data Analytics</span>
+        <span class="dot">•</span>
+        <span>Digital Product Development</span>
+      </p>
+      <p class="hero-desc">Designing Experiences. Discovering Insights. Building Impact.</p>
+      <div class="hero-btns">
+        <a href="#about" class="btn-primary">About Me</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <a href="#home" class="stat-card">
+          <span class="stat-num">3.73</span>
+          <span class="stat-label">GPA / IPK</span>
+        </a>
+        <a href="#projects" class="stat-card">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Portfolio</span>
+        </a>
+        <a href="#experience" class="stat-card">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Experience</span>
+        </a>
+      </div>
+      <div class="hero-skills-strip" id="skills">
+        <div class="skill-pill">01 Figma</div>
+        <div class="skill-pill">02 GitHub</div>
+        <div class="skill-pill">03 SQL</div>
+        <div class="skill-pill">04 Python</div>
+        <div class="skill-pill">05 Microsoft Office</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="photo-card">
+        <div class="photo-frame">
+          <img src="assets/images/photo.jpg" alt="Khansa Nur Khalisah" id="heroPhoto"/>
+          <div class="photo-placeholder" id="photoPlaceholder">
+            <span>KNK</span>
+          </div>
+        </div>
+        <div class="photo-badge">UI/UX · Data</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: ABOUT ========== -->
+  <section id="about" class="section about-section">
+    <div class="about-header">
+      <h2 class="section-eyebrow">02</h2>
+      <h3 class="about-title">
+        From wireframes to data<br/>
+        <em>I build products end to end</em>
+      </h3>
+    </div>
+    <div class="about-cards">
+      <div class="about-card">
+        <span class="about-card-num">01</span>
+        <h4>My Focus</h4>
+        <p>Design intuitive products backed by research, data, and strategic thinking, from user interfaces to business and marketing decisions.</p>
+      </div>
+      <div class="about-card">
+        <span class="about-card-num">02</span>
+        <h4>My Mission</h4>
+        <p>Help teams turn user needs, data, and ideas into digital experiences and strategies that create measurable value.</p>
+      </div>
+    </div>
+    <div class="about-body">
+      <div class="about-text-col">
+        <a href="assets/cv/CV-KhansaNurKhalisah.pdf" target="_blank" class="btn-cv-read">Read my complete CV ↗</a>
+        <p class="about-desc">Final-year Computer Science student at Universitas Jenderal Soedirman with hands-on experience across UI/UX design, data analytics, digital product development, digital marketing, and business planning. Curious by nature and driven to keep learning, I enjoy connecting with people and staying active in organizational work — a mindset that shapes how I collaborate and build across every project.</p>
+        <div class="about-action-btns">
+          <a href="assets/cv/CV-KhansaNurKhalisah.pdf" download class="btn-primary">Download CV</a>
+          <a href="#projects" class="btn-outline">View Projects</a>
+        </div>
+      </div>
+      <div class="about-circle-col">
+        <div class="circle-visual">
+          <div class="circle-outer">
+            <div class="circle-inner">
+              <span class="circle-top">DATA</span>
+              <div class="circle-divider"></div>
+              <span class="circle-bottom">DESIGN</span>
+            </div>
+          </div>
+          <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
+          <div class="orbit orbit-2"><span class="orbit-dot"></span></div>
+          <div class="orbit-label top-label">Analytics</div>
+          <div class="orbit-label right-label">UX Research</div>
+          <div class="orbit-label bottom-label">Prototyping</div>
+          <div class="orbit-label left-label">Data Viz</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: PROJECTS ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="projects-header">
+      <div class="projects-header-left">
+        <span class="section-eyebrow">03</span>
+        <p class="section-tag">Project Archive</p>
+        <h3 class="section-title">Projects shaped by<br/>curiosity and purpose.</h3>
+      </div>
+      <div class="projects-header-right">
+        <p class="section-subtitle">Several academic projects spanning product design,<br/>data analytics, and data management.</p>
+      </div>
+    </div>
+    <div class="projects-grid">
+      <!-- Card 1 (full width top) -->
+      <div class="project-card card-featured">
+        <div class="project-meta">UI/UX Design / 2025</div>
+        <h4>Pertamina RU IV Employee Scheduling System</h4>
+        <p>An intuitive scheduling interface designed to automate and streamline PR (preventive maintenance) planning for internal operations.</p>
+        <div class="project-tags">
+          <span>Figma</span><span>Design System</span><span>Prototype</span>
+        </div>
+        <a href="#" class="btn-case-study" target="_blank">View Case Study ↗</a>
+      </div>
+      <!-- Row 2 -->
+      <div class="project-card">
+        <div class="project-meta">UI/UX Design / 2024</div>
+        <h4>Lapak Soed Store</h4>
+        <p>A student-focused marketplace interface designed for buying and selling secondhand goods within the Unsoed community, built around simplicity and trust.</p>
+        <div class="project-tags">
+          <span>Figma</span><span>Design System</span><span>Prototype</span>
+        </div>
+        <a href="#" class="btn-case-study" target="_blank">View Case Study ↗</a>
+      </div>
+      <div class="project-card">
+        <div class="project-meta">UI/UX Design / 2024</div>
+        <h4>HitTix — Concert Ticket Booking</h4>
+        <p>Concert discovery and ticket-booking flow supported by system analysis, database design, and backend integration.</p>
+        <div class="project-tags">
+          <span>Figma</span><span>Design System</span><span>Prototype</span>
+        </div>
+        <a href="#" class="btn-case-study" target="_blank">View Case Study ↗</a>
+      </div>
+      <!-- Row 3 -->
+      <div class="project-card">
+        <div class="project-meta">UI/UX Design / 2026</div>
+        <h4>Customer Segmentation Dashboard for Phone Store</h4>
+        <p>A dashboard interface designed to segment phone store customers into distinct categories, helping the business optimize sales strategies and service approaches.</p>
+        <div class="project-tags">
+          <span>Figma</span><span>Design System</span><span>Prototype</span>
+        </div>
+        <a href="#" class="btn-case-study" target="_blank">View Case Study ↗</a>
+      </div>
+      <div class="project-card">
+        <div class="project-meta">UI/UX Design / 2024</div>
+        <h4>NBA Training Camp App</h4>
+        <p>An intuitive registration experience supported by a reusable design system for faster developer handoff.</p>
+        <div class="project-tags">
+          <span>Figma</span><span>Design System</span><span>Prototype</span>
+        </div>
+        <a href="#" class="btn-case-study" target="_blank">View Case Study ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: EXPERIENCE ========== -->
+  <section id="experience" class="section experience-section">
+    <div class="exp-header">
+      <div class="exp-header-left">
+        <span class="section-eyebrow">04</span>
+        <h3 class="section-title">Experience built through<br/>collaboration.</h3>
+      </div>
+      <div class="exp-header-right">
+        <p class="section-subtitle">Select a category to explore my internship,<br/>organizational journey, or project-based experience.</p>
+      </div>
+    </div>
+    <div class="exp-tabs">
+      <button class="exp-tab active" data-tab="all">✦ All Experience <span class="tab-count">12</span></button>
+      <button class="exp-tab" data-tab="internship">▣ Internship <span class="tab-count">2</span></button>
+      <button class="exp-tab" data-tab="organization">◎ Organization <span class="tab-count">5</span></button>
+      <button class="exp-tab" data-tab="project">◇ Project Experience <span class="tab-count">5</span></button>
+    </div>
+    <div class="exp-list" id="expList">
+      <!-- Internship items -->
+      <div class="exp-item" data-category="internship">
+        <span class="exp-category-tag">INTERNSHIP</span>
+        <div class="exp-content">
+          <span class="exp-year">2025</span>
+          <div class="exp-details">
+            <h4>UI/UX Designer Intern</h4>
+            <p class="exp-org">Kilang Pertamina Internasional</p>
+            <p>Designed an IT service-monitoring dashboard and data-visualization mockups while collaborating with developers and IT teams across 3+ internal tools.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="internship">
+        <span class="exp-category-tag">INTERNSHIP</span>
+        <div class="exp-content">
+          <span class="exp-year">2023</span>
+          <div class="exp-details">
+            <h4>Organizational Intern</h4>
+            <p class="exp-org">BEM Universitas Jenderal Soedirman</p>
+            <p>Supported organizational programs and cross-functional activities while developing foundational skills in teamwork, communication, and student leadership.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Organization items -->
+      <div class="exp-item" data-category="organization">
+        <span class="exp-category-tag">ORGANIZATION</span>
+        <div class="exp-content">
+          <span class="exp-year">2026</span>
+          <div class="exp-details">
+            <h4>Public Relations</h4>
+            <p class="exp-org">Volunteer Purwokerto</p>
+            <p>Managed external communication, community engagement, public outreach, and relationships with local stakeholders.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="organization">
+        <span class="exp-category-tag">ORGANIZATION</span>
+        <div class="exp-content">
+          <span class="exp-year">2025</span>
+          <div class="exp-details">
+            <h4>Chairman of Dies Natalis Informatics</h4>
+            <p class="exp-org">Faculty of Engineering, Universitas Jenderal Soedirman</p>
+            <p>Led 6 divisions and 40+ committee members through program planning, resource allocation, budgeting, and event execution.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="organization">
+        <span class="exp-category-tag">ORGANIZATION</span>
+        <div class="exp-content">
+          <span class="exp-year">2025</span>
+          <div class="exp-details">
+            <h4>Digital Marketing</h4>
+            <p class="exp-org">Smartani Greenhouse IoT Monitoring</p>
+            <p>Managed Instagram and TikTok content strategies to strengthen audience engagement and increase project brand awareness.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="organization">
+        <span class="exp-category-tag">ORGANIZATION</span>
+        <div class="exp-content">
+          <span class="exp-year">2025</span>
+          <div class="exp-details">
+            <h4>Tracer Study Surveyor Team</h4>
+            <p class="exp-org">Faculty of Engineering, Universitas Jenderal Soedirman</p>
+            <p>Collected and verified alumni career data to support graduate-employability evaluation and accreditation reporting.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="organization">
+        <span class="exp-category-tag">ORGANIZATION</span>
+        <div class="exp-content">
+          <span class="exp-year">2024</span>
+          <div class="exp-details">
+            <h4>Data Analysis &amp; Research Staff</h4>
+            <p class="exp-org">BEM Universitas Jenderal Soedirman</p>
+            <p>Analyzed organizational data and prepared research-based insights and recommendations for internal programs.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Project Experience items -->
+      <div class="exp-item" data-category="project">
+        <span class="exp-category-tag">PROJECT EXPERIENCE</span>
+        <div class="exp-content">
+          <span class="exp-year">2025</span>
+          <div class="exp-details">
+            <h4>Posyandu Harapan Bunda Information System</h4>
+            <p class="exp-org">UI/UX Designer</p>
+            <p>Designed a healthcare information system for administration, patient registration, service queues, and health-data recording.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="project">
+        <span class="exp-category-tag">PROJECT EXPERIENCE</span>
+        <div class="exp-content">
+          <span class="exp-year">2024</span>
+          <div class="exp-details">
+            <h4>Dreamday Planner</h4>
+            <p class="exp-org">UI/UX Designer</p>
+            <p>Designed order, scheduling, and event-management flows and refined the experience through usability testing with five target users.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="project">
+        <span class="exp-category-tag">PROJECT EXPERIENCE</span>
+        <div class="exp-content">
+          <span class="exp-year">2024</span>
+          <div class="exp-details">
+            <h4>House Price Prediction in Tebet</h4>
+            <p class="exp-org">Researcher &amp; Developer</p>
+            <p>Cleaned more than 1,000 property listings and developed a regression model using Python, Pandas, and NumPy.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="project">
+        <span class="exp-category-tag">PROJECT EXPERIENCE</span>
+        <div class="exp-content">
+          <span class="exp-year">2024</span>
+          <div class="exp-details">
+            <h4>NBA Training Camp App</h4>
+            <p class="exp-org">UI/UX Designer</p>
+            <p>Designed the registration experience and created reusable design components to maintain interface consistency.</p>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item" data-category="project">
+        <span class="exp-category-tag">PROJECT EXPERIENCE</span>
+        <div class="exp-content">
+          <span class="exp-year">2024</span>
+          <div class="exp-details">
+            <h4>HitTix Concert Ticket Booking Platform</h4>
+            <p class="exp-org">UI/UX Designer</p>
+            <p>Designed ticket discovery, event-detail, and booking flows while contributing to system analysis, database design, and backend integration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: CERTIFICATES ========== -->
+  <section id="certificates" class="section certificates-section">
+    <div class="cert-header">
+      <span class="section-eyebrow">05</span>
+      <h3 class="section-title">A growing record of<br/>continuous learning.</h3>
+    </div>
+    <div class="cert-carousel-wrapper">
+      <div class="cert-track" id="certTrack">
+        <div class="cert-slide">
+          <div class="cert-card">
+            <img src="assets/certificates/cert-1.jpg" alt="Certificate 1" />
+            <div class="cert-placeholder">Certificate 1</div>
+          </div>
+        </div>
+        <div class="cert-slide">
+          <div class="cert-card">
+            <img src="assets/certificates/cert-2.jpg" alt="Certificate 2" />
+            <div class="cert-placeholder">Certificate 2</div>
+          </div>
+        </div>
+        <div class="cert-slide">
+          <div class="cert-card">
+            <img src="assets/certificates/cert-3.jpg" alt="Certificate 3" />
+            <div class="cert-placeholder">Certificate 3</div>
+          </div>
+        </div>
+        <div class="cert-slide">
+          <div class="cert-card">
+            <img src="assets/certificates/cert-4.jpg" alt="Certificate 4" />
+            <div class="cert-placeholder">Certificate 4</div>
+          </div>
+        </div>
+        <div class="cert-slide">
+          <div class="cert-card">
+            <img src="assets/certificates/cert-5.jpg" alt="Certificate 5" />
+            <div class="cert-placeholder">Certificate 5</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cert-nav">
+      <button class="cert-btn" id="certPrev" aria-label="Previous">&#8592;</button>
+      <div class="cert-dots" id="certDots"></div>
+      <button class="cert-btn" id="certNext" aria-label="Next">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-top">
+      <div class="contact-left">
+        <span class="section-eyebrow">06</span>
+        <h3 class="contact-title">
+          Have an opportunity<br/>or idea in mind?
+        </h3>
+        <p class="contact-sub">Let's turn it into something meaningful, clear, and useful.</p>
+        <a href="https://wa.me/6282220636199" target="_blank" class="btn-lets-talk">Let's Talk ↗</a>
+      </div>
+      <div class="contact-right">
+        <div class="contact-info-card">
+          <div class="contact-info-item">
+            <span class="contact-icon">✉</span>
+            <div>
+              <span class="contact-info-label">Email</span>
+              <a href="mailto:kkhalisah45@gmail.com">kkhalisah45@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">in</span>
+            <div>
+              <span class="contact-info-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/khansank" target="_blank">linkedin.com/in/khansank</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">◎</span>
+            <div>
+              <span class="contact-info-label">Location</span>
+              <span>Purwokerto, Central Java</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-footer">
+      <div class="footer-name">KHANSA</div>
+      <p class="footer-tagline">Designed for clarity. Built with purpose.</p>
+      <p class="footer-copy">© 2026 Khansa Nur Khalisah</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
